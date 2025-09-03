@@ -1,0 +1,18 @@
+.one{
+    color: black;
+    padding: 30px;
+    border:solid black 10px;
+    margin: 20px;
+    height: 200px;
+    box-sizing: border-box;
+}
+.two{
+    color: maroon;
+    padding: 30px;
+    border: solid maroon 10px;
+    height: 200px;
+    margin: 20px;
+}
+.three{
+    background-color: cyan;
+}

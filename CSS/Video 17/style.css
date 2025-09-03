@@ -1,0 +1,39 @@
+/*div{
+    color: red;
+background-color: yellow;
+}*/
+/*.green{
+color: black;
+background-color: blue;
+}*/
+/*#red{
+    color: darkgreen;
+    background-color:lightcoral;
+}*/
+/* Child Selector colors only the child level
+/*div > p{
+    color: black;
+    background-color: brown;
+}*/
+/* Descendent level colors all which comes under div */
+div p{
+    color: brown;
+    background-color: rgb(45, 192, 45);
+}
+*{
+    margin: 0;
+padding: 0;
+}
+/* pseudo selector */
+a:visited{
+    color: red;
+}
+a:active{
+    color: cyan;
+}
+a:hover{
+    color: crimson;
+}
+p:first-child{
+    background-color: lime;
+}

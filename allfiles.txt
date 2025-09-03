@@ -1,0 +1,171 @@
+4fdbfbc530fc08f9a93b35a3dc88dfa5a86a3612
+d16b6dd911cfd0283d7dcc7daa6a324f6113c828
+dc2ccac69ef038de8a370be439b700e60f4463b5
+9b577b671e68e26f82b0b3014b1a45c1dcbd99a8
+81930975e64bdc6e66bf7a57ed1a67f638ad6397
+26c258cc2b49ae49871205ff8e2765c0a5d4d350
+3b631e1957cca627b9dc6105381369120434993e 
+afeb9afd1a6674b72faa18731c25319504f77c65 .gitignore
+4658ace8da3d3f86660e93b4066e5c45290edb79 .idea
+26d33521af10bcc7fd8cea344038eaaeb78d0ef5 .idea/.gitignore
+d6ebd4805981b8400db3e3291c74a743fef9a824 .idea/Sigma web development.iml
+a706cf5f962ecc1ce7d8eb3d0ea3e1bbd0eb1fdf .idea/material_theme_project_new.xml
+1b2d69351e8b58384566aba7da83f9e6f7d7b030 .idea/misc.xml
+1bf1e8b96e5ba9d4581636ab8c95667d49be27b4 .idea/modules.xml
+94a25f7f4cb416c083d265558da75d457237d671 .idea/vcs.xml
+c492fd0e455791961a0fc5cb73db1215dcd98d9b CSS
+0ea2b359d4c91788ae6a4de3cc34bc02c7be46a0 CSS/CSS ChapterWise Notes
+ee0b4f0856015f732c870d4fd2349017c5417a3a CSS/CSS ChapterWise Notes/Chapter 0
+327c0c60641e1e7d6be029b281d2ccc70d731336 CSS/CSS ChapterWise Notes/Chapter 0/Chapter-0-Introduction.pdf
+d44e84c119c406e62aeca7f137782617e8945f3b CSS/CSS ChapterWise Notes/Chapter 1
+9a20b6b11ec2694d4dd1a428710b8e90ebdb28d2 CSS/CSS ChapterWise Notes/Chapter 1/Chapter-1-CSS-Basics.pdf
+65d4f2fc76c9e1ea2a607d8a2df1823ea5ebd945 CSS/CSS ChapterWise Notes/Chapter 1/css1ps.pdf
+21086b030b6565f47edd253e0cf332021c6f0345 CSS/CSS ChapterWise Notes/Chapter 2
+0bef86e1c55fd8a1e0b401209e94ca81f4956428 CSS/CSS ChapterWise Notes/Chapter 2/Chapter 2.pdf
+175b57d9ed480b38f15641c2b3c7eba51f71c941 CSS/CSS ChapterWise Notes/Chapter 2/Chapter 2PS.pdf
+bb99d2b20674c3ab63c73ed7052ed6a36e4e35e4 CSS/CSS ChapterWise Notes/Chapter 3
+65fe2b9feafac5d05202a5c8e9aa53db08280047 CSS/CSS ChapterWise Notes/Chapter 3/Chapter 3 Practice Set.pdf
+93253089f6c09afca3c529527cf4dd1c0f9552d9 CSS/CSS ChapterWise Notes/Chapter 3/Chapter 3.pdf
+8644b2e5dbb491392341e97401a43ad8ea7397a0 CSS/CSS ChapterWise Notes/Chapter 4
+860b25880ac7e153b8fc7c3c89c33b879844846d CSS/CSS ChapterWise Notes/Chapter 4/Chapter 4 Practice Set.pdf
+7d8ee07222423424f1a72f2b598139261b0b6f83 CSS/CSS ChapterWise Notes/Chapter 4/Chapter 4.pdf
+ae94ff154e755936019fa4f52b16c758aaea7f93 CSS/CSS ChapterWise Notes/Chapter 5
+7dfeda5361da1c14b73fed1cdac6d39b8de98f59 CSS/CSS ChapterWise Notes/Chapter 5/Chapter 5 - Practice Set.pdf
+356fee184b1f0615b51d54b41a0e13dfd208ab55 CSS/CSS ChapterWise Notes/Chapter 5/Chapter 5.pdf
+51f8c4cb0ccac5ab95e86a7852253682a163dcdd CSS/CSS ChapterWise Notes/Chapter 6
+9787548c06892b35a091cd9486ce155090330268 CSS/CSS ChapterWise Notes/Chapter 6/Chapter 6 - Practice Set.pdf
+399c65566e05ab04fa7d1bd78278041772741532 CSS/CSS ChapterWise Notes/Chapter 6/Chapter 6.pdf
+4c3df149a749f56207215ac8ec41f446734d297b CSS/CSS ChapterWise Notes/Chapter 7
+ec4b3f9216100c9a8912b0a7d42a6698c3d9b88c CSS/CSS ChapterWise Notes/Chapter 7/Chapter 7 - Practice Set.pdf
+0c0df5157b25c0a11c34f8ab783ddfbea2699479 CSS/CSS ChapterWise Notes/Chapter 7/Chapter 7.pdf
+f23511f79cf683307049128b55488b0c4e7e2ded CSS/CSS ChapterWise Notes/Chapter 8
+8274319c70a959c0f6af049054c26c846eeb66f2 CSS/CSS ChapterWise Notes/Chapter 8/Chapter 8 - Practice Set.pdf
+01d38710bca3fe3d64f0bb783ed3cb61c0e9c9c8 CSS/CSS ChapterWise Notes/Chapter 8/Chapter 8.pdf
+188027d73c973b0d71f51866c12e172df24c62ce CSS/CSS ChapterWise Notes/Project
+62c7b524f992cab50f9eeb1b5481817b3082945f CSS/CSS ChapterWise Notes/Project/Project 1.pdf
+7f8bd1d1ecc80648fa7aeafbea1dfbdd1bc38d67 CSS/CSS ChapterWise Notes/Project/css
+e44d094648654b06a8c175ea04da7bc89eb5b513 CSS/CSS ChapterWise Notes/Project/css/responsive.css
+724b3614371111bf95e92e3bfd96d50d82c6ca63 CSS/CSS ChapterWise Notes/Project/css/style.css
+1bd5d6dd89a17ae3af0c27c75337e8634afc4215 CSS/CSS ChapterWise Notes/Project/css/utils.css
+d5cba9d6c463fdf58789f39ad4daafe393bce7b3 CSS/CSS ChapterWise Notes/Project/index.html
+71f0c3f792fe636289b843b0f63f230687611091 CSS/CSS ChapterWise Notes/Project/logo.png
+23f09d40bb53c509c0403c245c5b2fec04190f2b CSS/Practice sets
+41cc7da4842c3b58b06fe031b25f1ce4de3ef558 CSS/Practice sets/1
+bf2d2c9abf29753a8ba7ef9290a877a23b092ac6 CSS/Practice sets/1/index.html
+ad9ebfdce01e8cc94ff36419df8176277e3fdcae CSS/Practice sets/1/style.css
+034e71cb92d84416971d513419975b403fd2da0f CSS/Video 14
+83e47717d9d4d75d590dab0d78100a429f0e22f8 CSS/Video 14/CssIntro.html
+5a7f4b7fd6a4d067078b0a0d2d4f1d8dc37f205d CSS/Video 15
+18ae27f1475e315b949bd9cdbd485001ff2b34a3 CSS/Video 15/index.html
+1c09135607cb68f5b1240a33bd7e116b9a03c95d CSS/Video 15/style.css
+b3e7ecea4cee66aef43a42989fe8174ef3bf91dc CSS/Video 17
+aadd8d4d3362ad5fc844fd413575c8b5980ad97b CSS/Video 17/index.html
+6c04ca3013e043efa6a8f89c6139a59acb1eb7f4 CSS/Video 17/style.css
+05862171208e5a44ff3cf22d517329cdbb409d89 CSS/Video 18
+8c1e18c2c354393e491e26102289e639c4128683 CSS/Video 18/index.html
+1b868bbce60f6596c9884ea28f989ab6c7ab6a3b CSS/Video 18/style.css
+15baa172602b1612dfbaddd338047da15fc2cdf9 Html
+e2b68e346da3ddd0bee76f9864a9d46d57aeeba0 Html/Notes
+4ea7dd6efa0f58f85a317ea2d8dada63ddf194f7 Html/Notes/Chapter 0
+0f9d6ddce313762ed7495d579ab92b0bd558d570 Html/Notes/Chapter 0/html_course_chapter_0.pdf
+06114a1d4b30b3f9b43fd386954c41181fd6cd93 Html/Notes/Chapter 1
+66129bdf987239def8bc71d364a95c5007294712 Html/Notes/Chapter 1/html_course_chapter1_.pdf
+b2c827a71bf41a6522a99fbe2d3afb106df144b9 Html/Notes/Chapter 1/html_course_chapter_1_practice_set.pdf
+4f62fa079226a01018fc9338ff5b0695a5a83c31 Html/Notes/Chapter 2
+4c3f35d8cd84ddc3248481102afa1f3915c2ca23 Html/Notes/Chapter 2/html_course_chapter_2.pdf
+24facaeafa605f789b50c7c5b78d990ace99cda9 Html/Notes/Chapter 2/html_course_chapter_2_practice.pdf
+a1c2f5a372dc80588995956d12c049bd22434716 Html/Notes/Chapter 3
+bf00be393fd6a2cf59b1dd532af77efa13b07125 Html/Notes/Chapter 3/html_course_chapter_3.pdf
+7eab4bab8e2b71e3d83d06442a9135695be3e929 Html/Notes/Chapter 3/html_course_chapter_practice.pdf
+28888f3aaec36c136b11ab383c45324341bb5c41 Html/Notes/Chapter 4
+0c3b1dd3632e117e1b78753e667b304ba2db1eeb Html/Notes/Chapter 4/html_course_chapter_4.pdf
+41818ae12146a0e5fc1fedf0a8df13cdcc610838 Html/Notes/Chapter 4/html_course_chapter_4_practice.pdf
+ebc51e53edd7f8e0e01e25ac07025928d8ad0500 Html/Notes/Chapter 5
+7431de74954715e51281ffae43e9c9c94cccebd3 Html/Notes/Chapter 5/html_course_chapter_5.pdf
+349679895e31818036aea4d97f67bd82a6d75f15 Html/Practice sets
+242c1edbd9c6e3aa40efc26798b446efe30373d2 Html/Practice sets/Chapter 0 practice set
+60608d3ab3dc09de9f47255f665a516da7145000 Html/Practice sets/Chapter 0 practice set/index.html
+ce31a1f834e433f4520f81f781edc308b3564a87 Html/Practice sets/Chapter 2 practice set
+cdb82ba4acf046e766bbf424f33d5c350f3f3750 Html/Practice sets/Chapter 2 practice set/Cricketers.html
+d03a4f888cd21843e59f55997e5fb1827544692d Html/Practice sets/Chapter 2 practice set/Hamsters.html
+042368875570064b550e201a8351bb71532187ea Html/Practice sets/Chapter 2 practice set/OIP.webp
+eb1eedb6ec04d4870309afcd5c55343703801340 Html/Practice sets/Chapter 2 practice set/Rohit.webp
+d5c77ba5f2777f6b78872f9eb82535d026d89886 Html/Practice sets/Chapter 2 practice set/Sachin.jpg
+0c5f1e9b710b76980bb7bb28ffefd8a4e68f2c23 Html/Practice sets/Chapter 2 practice set/Virat.avif
+2dc13cf926e0fd63cfa05d549cfac871755f07f6 Html/Practice sets/Chapter 2 practice set/Yuvi.webp
+11fdcde29b3c3b241c1d6b702805517c5e999680 Html/Practice sets/Chapter 2 practice set/dhoni.jpg
+a58286d75f39acd324c872cc9629b3bb4e2bf1bc Html/Practice sets/Chapter 2 practice set/index.html
+34ebd524b0c8ccbd8131b105d16ae0e7e1ad2e35 Html/Practice sets/Chapter 2 practice set/style.css
+58706372f051183b8847e4f90a163eaf328970a7 Html/Practice sets/Chapter 3 practice set
+ce90ff397594a3877cb53d42a421c5932702064f Html/Practice sets/Chapter 3 practice set/index.html
+0e2635af2d304d715a8e591474acf7ec4932cf3f Html/Practice sets/Chapter 4 practice set
+03f8db006647f9726a943a401f97b61aaf2ed7b6 Html/Practice sets/Chapter 4 practice set/Scorecard.html
+3509777fcb08c4016aa184dc13b6f7775b119fd6 Html/Practice sets/Chapter 4 practice set/index.html
+b874215f4a20a7030eae30d4f267cf1cea9820f0 Html/Practice sets/Chapter 4 practice set/travelbooking.html
+0c8f9557cd26cf90ddb89fd1de00b050ffaf9f5b Html/Practice sets/Chapter 5 practice set
+cb2edd74a69513cb1a49a43a0d873e5811c3378e Html/Practice sets/Chapter 5 practice set/exercise.html
+8b20e5d84ec8f63a6f9da6672424dc336984fcea Html/Practice sets/Chapter 5 practice set/index.html
+a846505111d79c2b65f74681f00028b154128d4c Html/Video10
+4778a94e2fe2adb32b74b38c6ad85955d136ecb7 Html/Video10/index.html
+e93ea0437199ba0c8a928227d588f108819dc33d Html/Video11
+585860a55eb584db467abefe80515fc8d64b8a75 Html/Video11/index.html
+a3ed8cf7cec87be6d1ce0339e7283ab98f1ce710 Html/Video12
+d1def95524fa1a030c78a6c9939cb77d04a201e3 Html/Video12/index.html
+363341d6c6f43c9f39b68ba7c8b965abe59c9b09 Html/Video2
+8859a3cd5a613cca7d899f35c6a969f9aa6a3ad8 Html/Video2/.idea
+505f8705a53c734fe78df0753c7e9f93280c3a71 Html/Video2/.idea/material_theme_project_new.xml
+f6dc64ed11bbf67e5cba128daf20b2a96941fd80 Html/Video2/.idea/modules.xml
+310f33c325b1a2b163b6955d1cede621e58b2299 Html/Video2/.idea/workspace.xml
+17bc757fd994a0b9579308e335a490f43752e098 Html/Video2/index.html
+1f7a69e7b80582c5375fac240b4eaa78b5eb822b Html/Video2/script.js
+39091c340848fc8e0406610d74275d4e8c1d3174 Html/Video2/style.css
+62477a1c801fcd01100dae293bde5107a1efbc5a Html/Video3
+9018b9c558bbe026c3d55e02bec2e79dc38a9dbb Html/Video3/Bookmarks.html
+827222759c02300bc7341dc08c7c9f2d4b681016 Html/Video3/index.html
+4b20e4b4c2039276cfefb48d4ea399b0f7f93425 Html/Video3/script.js
+563a507908d01b5a219c86039c56f5d2a5d4520b Html/Video3/style.css
+b94990b38268a3ed1e9ab8a94a78d52a01ca9701 Html/Video5
+082de9048a4bc142686f05fd3e44032643806d43 Html/Video5/Screenshot 2025-05-13 225818.png
+3563bf05047df9b63834b5f6b0cd996720948e7b Html/Video5/index.html
+cf1f27038dd8a60e4ec1088404cfce4d74d7c863 Html/Video6
+1638192b1e34d4302f2ae3ac3341ee86a7f8c959 Html/Video6/index.html
+7396f5442d3e6c7e59605028479977e68cb922b7 Html/Video7
+57b9509fb9ae5f122753005eeeae337129d7da2e Html/Video7/forms.html
+daf937f17bfd4e27a150cc0ecff4db3e459a4d0f Html/Video7/index.html
+0899fbe13f31a86eb50701a427ae7f172374554b Html/Video8
+bda7efa3f5c01c1bdea82ca6f7f09e1b87c18f5e Html/Video8/index.html
+2b4b17de10cf5bd3bddcf4d5d1bf0326b4fa0435 Html/Video8/quickquiz.html
+241f88b6539b599e904ef9e5b5d693c0e4b392e3 Html/Video8/style.css
+6f17f3cb379731899ccc444054b6094bafd79b26 Html/Video9
+a044bc2606bd4d37f055f6e30375243c5672715b Html/Video9/index.html
+bc83f3a3367c4675f4c3e145c68d5ec7bfece793 Html/Video9/style.css
+aac8b2bb548ff8efc1a0b778d6884446d2f79a58 
+83ce4cfffa9b1a9fb33b3b1cdabc79b7e19659b2 Html
+445e6895c6fabfac991ff3436e1c1599c7b76293 Html/Practice sets
+d4aff00536b513eb12a23aaec83a0b65dab89366 Html/Practice sets/Chapter 2 practice set
+db08716193da2476d1baedc8d71b31fca97c7869 Html/Practice sets/Chapter 2 practice set/3secs.mp4
+84ed27fded656f571c714a4c45059ec0b2878c77 Html/Practice sets/Chapter 4 practice set
+4f7892d3d26b02e8bc8f1ad94ba371dbf8de4a55 Html/Practice sets/Chapter 4 practice set/vecteezy_countdown-timer-intro-video-with-paper-background_11362996.mp4
+30c5ba435ec07aef275a8ec79cd2900671f1b0cd Html/Practice sets/Chapter 5 practice set
+f778c53c2e4a2868c39bb0a198f10c7efa3c1f71 Html/Practice sets/Chapter 5 practice set/1.mp3
+eb7d56002236d5dd54e0643d6d4b8e8428e7c00b Html/Practice sets/Chapter 5 practice set/1.mp4
+9d3831d350250ead70e0b6f7435e3e857824ebb0 Html/Practice sets/Chapter 5 practice set/2.mp3
+e4b1ca7d1e36b9b5950a82a567753dfc79b48e05 Html/Practice sets/Chapter 5 practice set/3.mp3
+0f34c725000ac518a5ca68ac998f2389a5b642e7 Html/Practice sets/Chapter 5 practice set/4.mp3
+c4903dd7a0f4bbd85d5f9fa880d6e8b812637373 Html/Practice sets/Chapter 5 practice set/4.mp4
+093e0e71eb1b3f546fde5542ea5977d08a41ffd4 Html/Practice sets/Chapter 5 practice set/5.mp3
+4bc960ca2d2529a05496bae603c2024f3bca02d7 Html/Practice sets/Chapter 5 practice set/5.mp4
+29c576204bf4cd6244a46f94ebda2a7a33560fff Html/Practice sets/Chapter 5 practice set/6.mp3
+7725061ad21eead3698ef7ad80e848bbaec13395 Html/Video10
+77029186f5a6093bc19432f56d7e9003b0a8aeb1 Html/Video10/second-hand-149907.mp3
+5cb02a1373d88b0f644e824aeb1311023d488965 
+dc1519e5e822101ce72b72022529aa5cc7f8d743 Html
+361648e12d6f4ce61e36e2ba69d2ba4a9a5574fe Html/Practice sets
+761bca408f9aae00dd03717a7c0ed6e6ef8313fc Html/Practice sets/Chapter 5 practice set
+9e93b02e89dfbdef91b141602a2b0b1b5226c775 Html/Practice sets/Chapter 5 practice set/2.mp4
+8822a96f16e92b68d1eefb617cfa9e95f33be539 Html/Practice sets/Chapter 5 practice set/3.mp4
+61bf54d5cf213831de695d0f93e590b7f669065b Html/Practice sets/Chapter 5 practice set/6.mp4
+89aca0136c4f7636a429fc7ea12ee004720099a9 
+024b04940bffef8f2acf856c3eca4171160fd818 
+d13e7a4d440de53050da8df8ae7eab5f8cc8230d 
+47f8969761603bce67557ac01602658dd5298245 .gitignore
