@@ -1,0 +1,12 @@
+# Ignore videos and audio
+*.mp4
+*.mp3
+*.wav
+
+# Ignore zip/exe
+*.zip
+*.exe
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
