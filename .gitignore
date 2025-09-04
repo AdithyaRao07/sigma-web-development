@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OS files
 .DS_Store
 Thumbs.db
@@ -22,3 +23,17 @@ build/
 
 # Logs
 *.log
+=======
+# Ignore videos and audio
+*.mp4
+*.mp3
+*.wav
+
+# Ignore zip/exe
+*.zip
+*.exe
+
+# Ignore OS/system files
+.DS_Store
+Thumbs.db
+>>>>>>> 1d08fbfcfb068259096cc5b9c0a4008c4f811484
